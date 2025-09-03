@@ -1,0 +1,22 @@
+[
+  {"model": "studentapp.student", "pk": 1, "fields": {"name": "Neelima", "age": 21, "course": "Python"}},
+  {"model": "studentapp.student", "pk": 2, "fields": {"name": "Rahul", "age": 22, "course": "Django"}},
+  {"model": "studentapp.student", "pk": 3, "fields": {"name": "Priya", "age": 20, "course": "Java"}},
+  {"model": "studentapp.student", "pk": 4, "fields": {"name": "Amit", "age": 23, "course": "Data Science"}},
+  {"model": "studentapp.student", "pk": 5, "fields": {"name": "Sneha", "age": 19, "course": "C++"}},
+  {"model": "studentapp.student", "pk": 6, "fields": {"name": "Vikram", "age": 24, "course": "Machine Learning"}},
+  {"model": "studentapp.student", "pk": 7, "fields": {"name": "Anjali", "age": 22, "course": "JavaScript"}},
+  {"model": "studentapp.student", "pk": 8, "fields": {"name": "Rohit", "age": 25, "course": "React"}},
+  {"model": "studentapp.student", "pk": 9, "fields": {"name": "Meena", "age": 20, "course": "HTML & CSS"}},
+  {"model": "studentapp.student", "pk": 10, "fields": {"name": "Karan", "age": 23, "course": "Angular"}},
+  {"model": "studentapp.student", "pk": 11, "fields": {"name": "Divya", "age": 21, "course": "Node.js"}},
+  {"model": "studentapp.student", "pk": 12, "fields": {"name": "Suresh", "age": 24, "course": "C#"}},
+  {"model": "studentapp.student", "pk": 13, "fields": {"name": "Manisha", "age": 22, "course": "AI"}},
+  {"model": "studentapp.student", "pk": 14, "fields": {"name": "Arjun", "age": 23, "course": "Flutter"}},
+  {"model": "studentapp.student", "pk": 15, "fields": {"name": "Riya", "age": 20, "course": "PHP"}},
+  {"model": "studentapp.student", "pk": 16, "fields": {"name": "Deepak", "age": 25, "course": "SQL"}},
+  {"model": "studentapp.student", "pk": 17, "fields": {"name": "Shalini", "age": 19, "course": "Ruby"}},
+  {"model": "studentapp.student", "pk": 18, "fields": {"name": "Mohit", "age": 21, "course": "Kotlin"}},
+  {"model": "studentapp.student", "pk": 19, "fields": {"name": "Geeta", "age": 22, "course": "Swift"}},
+  {"model": "studentapp.student", "pk": 20, "fields": {"name": "Sanjay", "age": 24, "course": "Go"}}
+]
